@@ -1,2 +1,3 @@
 Welcome to the Artificial-Intelligence wiki!
-https://github.com/openai
+1. https://github.com/openai
+2. https://ru.wikipedia.org/wiki/OpenAI
